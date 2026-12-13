@@ -46,12 +46,20 @@
     .showcaseGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-bottom:15px}.showcaseCard{display:flex;flex-direction:column;gap:5px;padding:20px;border-radius:19px;background:#fffdfa;border:1px solid #efe3d4}.showcaseCard small{color:#a15e35;font-weight:800;font-size:11px}.showcaseCard b{font-size:17px}.showcaseCard span{font-size:12px;color:#77716b}.showcaseCard strong{margin-top:9px;font-size:11px;color:#b26030}.yearUnavailable{max-width:1280px;margin:50px auto;padding:0 28px}.yearCard{background:#fffdfa;border:1px solid #efe3d4;border-radius:25px;padding:55px;min-height:280px}.yearCard h2{font-size:28px;margin:20px 0 6px}.yearCard p{color:#77716b}
     @media(max-width:900px){.schoolName{font-size:22px}.mainNav{gap:8px}.showcaseGrid{grid-template-columns:1fr}.patrolOverview{grid-template-columns:repeat(3,1fr)}}
     @media(max-width:600px){.schoolName{font-size:20px}.yearPicker{font-size:0}.yearPicker select{font-size:11px}.featureLink{align-items:flex-start;flex-wrap:wrap}.featureLink strong{margin-left:60px}.patrolOverview{grid-template-columns:1fr}.yearUnavailable{padding:0 15px}.yearCard{padding:30px}.accessNote{right:10px;bottom:10px}}
+
+    /* Topic views keep the homepage short while retaining every source link. */
+    .topbar{height:auto;min-height:88px;flex-wrap:wrap;padding:13px 0;row-gap:9px}.schoolName{font-size:clamp(20px,2.1vw,27px);line-height:1.2}.schoolName small{font-size:12px;letter-spacing:.04em;color:#9c5d38;font-weight:800}.brandMark{flex:none}.mainNav{order:3;width:100%;justify-content:flex-start;margin-left:50px;gap:25px}.mainNav a{font-size:14px;padding:5px 0}.topright{margin-left:auto}.warm-design .hero{min-height:245px;padding:27px 42px}.warm-design .hero h1{font-size:clamp(36px,4vw,48px)}.quickGrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.quick{min-height:170px;padding:22px 20px;border:2px solid #ead9c2;border-radius:24px;box-shadow:0 10px 25px #7e60421a}.quick:hover,.quick:focus-visible{border-color:#e88e49;background:#fff9f0}.quick .glyph{font-size:31px;line-height:1;color:#c66f36}.quick b{font-size:20px;margin-top:13px}.quick span:last-child{font-size:14px;margin-top:5px}.quick:after{content:'進入主題  →';align-self:flex-end;font-size:12px;font-weight:850;color:#ad6035;margin-top:auto}
+    .contentView{background:#fffdf9;border:1px solid #eadccb;border-radius:28px;padding:23px 27px 30px;margin:24px 0;scroll-margin-top:130px;box-shadow:0 12px 32px #6e533e0d}.contentView>.sectionHead{margin:8px 0 20px;padding:15px 17px;border-radius:18px;background:#f9f2e8}.contentView>.sectionHead h2{font-size:clamp(25px,3vw,34px)}.contentView>.sectionHead p{font-size:15px}.contentView .panel,.contentView .scheduleCard,.contentView .source{border-color:#e9dccc}.contentView .docCopy b,.contentView .scheduleCard b{font-size:15px}.contentView .docCopy small,.contentView .scheduleCard small{font-size:13px}.observationView{background:#fff2e2;border-color:#eacbaa}.observationView>.sectionHead{background:#f8dfc2;border:1px solid #edcfaa}.observationRecords{background:#fffaf4}.viewBar{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#90623e;font-size:13px;font-weight:800}.viewBar a,.sectionFoot a,.homeMore a{display:inline-flex;align-items:center;justify-content:center;border:1px solid #e6cba9;background:#fffaf1;border-radius:999px;padding:7px 14px;color:#8a4f2e}.viewBar a:hover,.sectionFoot a:hover,.homeMore a:hover{background:#f9e8d1}.sectionFoot{display:flex;justify-content:flex-end;margin-top:22px}.homeMore{display:flex;gap:11px;justify-content:center;flex-wrap:wrap;margin-top:25px;font-size:13px;font-weight:800}.quickArea>.sectionFoot{margin-top:17px}.quickArea{padding-bottom:8px}.mainNav a[aria-current="page"]{color:#b76530;border-color:#ed8537}.yearCard{text-align:center}
+    @media(max-width:1050px){.quickGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:900px){.mainNav{margin-left:0;gap:17px;overflow-x:auto}.topright .date{display:none}.schoolName{font-size:23px}.quick b{font-size:21px}}
+    @media(max-width:600px){.topbar{padding:10px 0}.schoolName{font-size:17px;white-space:normal;max-width:250px}.schoolName small{font-size:10px}.brand{gap:8px}.brandMark{width:32px;height:32px;font-size:12px}.mainNav{gap:16px}.mainNav a{font-size:12px}.quickGrid{grid-template-columns:1fr;gap:12px}.quick{min-height:145px;padding:18px 20px}.quick b{font-size:21px}.warm-design .hero{min-height:300px;padding:28px 23px 158px}.contentView{padding:15px;margin:15px 0;border-radius:22px}.contentView>.sectionHead{padding:16px;align-items:flex-start}.contentView>.sectionHead h2{font-size:25px}.viewBar{font-size:12px}.showcaseGrid{grid-template-columns:1fr}.observationRecords .panelTitle{align-items:flex-start;flex-direction:column;gap:4px}}
+    @media print{.viewBar,.sectionFoot,.homeMore{display:none!important}.contentView{border:0;box-shadow:none;padding:0}.contentView>.sectionHead{padding:0;background:none}.quickGrid{grid-template-columns:repeat(2,1fr)}}
   </style>
 </head>
 <body>
   <div class="shell">
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="回到首頁"><span class="brandMark">JK</span><span class="schoolName">建功國小<small>課程與教學</small></span></a>
+      <a class="brand" href="#top" aria-label="回到首頁"><span class="brandMark">JK</span><span class="schoolName">臺中市北屯區建功國民小學<small>正常化教學資料統整中心</small></span></a>
       <nav class="mainNav" aria-label="訪視資料快速導覽"><a href="#timetable">課表</a><a href="#curriculum">課程計畫</a><a href="#patrol">巡堂記錄</a><a href="#observation">公開觀課</a><a href="#all-docs">資料索引</a></nav><div class="topright"><span class="date" id="today"></span><label class="yearPicker">學年度 <select id="schoolYear" aria-label="選擇學年度"><option value="115" selected>115 學年度</option><option value="116">116 學年度</option><option value="117">117 學年度</option></select></label></div>
     </header>
 
@@ -59,9 +67,9 @@
       <section class="hero" aria-labelledby="hero-title">
         <div class="heroText">
           <div class="eyebrow">JK · CURRICULUM · TEACHING</div>
-          <h1 id="hero-title">課程與教學<br>資料中心</h1>
-          <p>建功國小課程與教學資料，從校本課程、課表到教學紀錄，清楚呈現每一段教與學的歷程。</p>
-          <div class="heroActions"><a class="btn btnLight" href="#quick">瀏覽資料 <span>↓</span></a><a class="btn btnOutline" href="https://drive.google.com/drive/folders/1rK0U1z-DRgSUx3ELQ9VwpC-27--CYMCe" target="_blank" rel="noopener">雲端資料夾 ↗</a></div>
+          <h1 id="hero-title">115 學年度<br>課程與教學資料</h1>
+          <p>課表、課程計畫、巡堂紀錄與公開觀課，選擇下方主題即可查閱。</p>
+          <div class="heroActions"><a class="btn btnLight" href="#quick">選擇資料主題 <span>↓</span></a><a class="btn btnOutline" href="https://drive.google.com/drive/folders/1rK0U1z-DRgSUx3ELQ9VwpC-27--CYMCe" target="_blank" rel="noopener">雲端資料夾 ↗</a></div>
         </div>
         <div class="bikoPose bikoWave" role="img" aria-label="Biko 揮手" title="Biko 歡迎您"></div>
       </section>
@@ -69,16 +77,16 @@
       <details class="accessNote"><summary aria-label="文件存取說明">ⓘ 文件存取</summary><p>部分文件需以學校帳號登入；如無法開啟，請洽管理者確認閱讀權限。</p></details>
 
       <section id="quick">
-        <div class="sectionHead"><div><div class="sectionNo">01 / Quick access</div><h2>快速入口</h2><p>先從最常檢視的資料開始。</p></div></div>
+        <div class="sectionHead"><div><div class="sectionNo">01 / Quick access</div><h2>選擇資料主題</h2><p>點選主題卡片，進入該項資料頁。</p></div></div>
         <div class="quickGrid">
           <a class="quick" href="#timetable"><span class="glyph">▦</span><b>115 學年度課表</b><span>導師、科任、資源班、教室</span></a>
           <a class="quick" href="#curriculum"><span class="glyph">▤</span><b>課程計畫</b><span>總體架構與各年級計畫</span></a>
-          <a class="quick" href="https://beavertechsystem-star.github.io/jk-patrol-system/" target="_blank" rel="noopener"><span class="glyph">◎</span><b>巡堂紀錄</b><span>直接開啟巡堂系統 ↗</span></a>
-          <a class="quick" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener"><span class="glyph">◉</span><b>公開觀課</b><span>直接開啟公開觀課網站 ↗</span></a>
+          <a class="quick" href="#patrol"><span class="glyph">◎</span><b>巡堂紀錄</b><span>本學期統計、年級分布與紀錄入口</span></a>
+          <a class="quick" href="#observation"><span class="glyph">◉</span><b>公開觀課</b><span>近期成果、最新紀錄與完整網站</span></a>
         </div>
       </section>
 
-      <section id="timetable">
+      <section id="timetable" class="contentView">
         <div class="sectionHead"><div><div class="sectionNo">02 / Timetable</div><h2>115 學年度課表</h2><p>快速開啟各類總課表，供課程與授課安排檢閱。</p></div><span class="badge ready">已找到 5 份總課表</span></div>
         <div class="scheduleGrid">
           <article class="scheduleCard"><b>級任導師總課表</b><small>全校班級課程安排</small><a href="https://drive.google.com/file/d/17xaGu6FVCQPdzmR_A1EkPVKkBax-WlHo/view" target="_blank" rel="noopener">開啟 PDF ↗</a></article>
@@ -90,7 +98,7 @@
         </div>
       </section>
 
-      <section id="curriculum">
+      <section id="curriculum" class="contentView">
         <div class="sectionHead"><div><div class="sectionNo">03 / Curriculum plan</div><h2>校本課程與執行情形</h2><p>計畫附件已建立入口；各課程實際執行紀錄可逐項補上。</p></div><span class="badge ready">115 課程計畫已找到</span></div>
         <a class="featureLink" href="https://script.google.com/a/macros/mail.jkes.tc.edu.tw/s/AKfycbwDtN0xjhgmkPGXZ5ct5vJdTch4z_YUwwsM4yXErSsUue9m1BGvSTf2z2EB1lk_r5dhYg/exec" target="_blank" rel="noopener"><span class="featureIcon">✦</span><span><b>建功心社區情</b><small>探索在地、連結生活的校本課程</small></span><strong>開啟課程網站 ↗</strong></a>
         <div class="columns">
@@ -125,7 +133,7 @@
         </div>
       </section>
 
-      <section id="patrol">
+      <section id="patrol" class="contentView">
         <div class="sectionHead"><div><div class="sectionNo">04 / Classroom patrol</div><h2>巡堂紀錄</h2><p>本學期巡堂概況由校內系統即時彙整。</p></div><a class="btn btnLight" href="https://beavertechsystem-star.github.io/jk-patrol-system/" target="_blank" rel="noopener">開啟巡堂系統 ↗</a></div>
         <div class="patrolOverview">
           <div class="metricCard"><small>本學期巡堂</small><b id="patrolCount">讀取中</b><span id="patrolMeta">連接巡堂系統…</span></div>
@@ -135,20 +143,25 @@
         <div class="columns" style="margin-top:14px"><div class="panel"><div class="panelTitle"><h3>各年級巡堂概況</h3><span id="patrolStatus">資料同步中</span></div><div id="patrolGrades" class="gradeSummary">正在讀取年級分布…</div></div><div class="panel"><div class="panelTitle"><h3>巡堂摘要</h3><span>本學期</span></div><p id="patrolDigest" class="digest">正在讀取巡堂紀錄…</p><a class="textLink" href="https://beavertechsystem-star.github.io/jk-patrol-system/" target="_blank" rel="noopener">查看完整紀錄與處理情形 ↗</a></div></div>
       </section>
 
-      <section id="observation">
-        <div class="sectionHead"><div><div class="sectionNo">05 / Open class observation</div><h2>公開觀課與教學研究</h2><p>近期公開授課與觀課成果。</p></div><a class="btn btnLight" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener">開啟公開觀課網站 ↗</a></div>
-        <div class="showcaseGrid" aria-label="公開觀課展示精選">
+      <section id="observation" class="contentView observationView">
+        <div class="sectionHead"><div><div class="sectionNo">05 / Open class observation</div><h2>公開觀課與教學研究</h2><p>近期公開授課成果與觀課紀錄。</p></div><a class="btn btnLight" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener">開啟公開觀課網站 ↗</a></div>
+        <div class="showcaseGrid" aria-label="近期公開觀課成果">
           <a class="showcaseCard" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener"><small>2026.12.08 · 六年級 · 綜合活動</small><b>尊重與珍惜生命</b><span>謝丞隆老師 · 608 班</span><strong>至公開觀課網站看完整資料 ↗</strong></a>
           <a class="showcaseCard" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener"><small>2026.11.26 · 六年級 · 綜合活動</small><b>團隊生活小達人</b><span>邱琬媜老師 · 607 班</span><strong>至公開觀課網站看完整資料 ↗</strong></a>
           <a class="showcaseCard" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener"><small>2026.11.25 · 四年級 · 自然</small><b>聲光世界真有趣</b><span>廖敏伶老師 · 406 班</span><strong>至公開觀課網站看完整資料 ↗</strong></a>
         </div>
-        <div class="columns">
-          <div class="panel"><div class="panelTitle"><h3>觀課紀錄</h3><span>已有多筆紀錄</span></div><div class="docList"><a class="doc" href="https://drive.google.com/file/d/1BwL0TnQBX8mDFHuQuq8aLCw2Ifm5mxr6/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>公開觀課完整紀錄</b><small>2026-12-08 · 第 1 節</small></span><span class="docArrow">↗</span></a><a class="doc" href="https://drive.google.com/file/d/1s1PQZ4_aw2Gj51t_fWJQSttZBGvR07HG/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>公開觀課完整紀錄</b><small>2026-11-26 · 第 7 節</small></span><span class="docArrow">↗</span></a><a class="doc" href="https://drive.google.com/file/d/129k-91d2QxVG1mdlYCSlEdB5jbnSR93l/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>公開觀課完整紀錄</b><small>2026-11-13 · 第 5 節</small></span><span class="docArrow">↗</span></a><a class="doc" href="https://drive.google.com/file/d/1xCoMaSK0VLcyyksm0qsmNvW412d3FxnB/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>公開觀課完整紀錄</b><small>2026-11-18 · 第 4 節</small></span><span class="docArrow">↗</span></a></div></div>
-          <div class="panel"><div class="panelTitle"><h3>觀課活動佐證</h3><span>依學校辦理情形補件</span><span class="bikoPose poseMini bikoPresent" role="img" aria-label="Biko 展示觀課資料"></span></div><div class="statusList"><div class="statusRow"><div><b>公開授課實施期程與名單</b><small>活動規劃或公告</small></div><span class="badge pending">待補入口</span></div><div class="statusRow"><div><b>觀課前會談與教案</b><small>授課單元、教學設計</small></div><span class="badge pending">待補入口</span></div><div class="statusRow"><div><b>觀課後議課與成果</b><small>議課紀錄、照片或省思</small></div><span class="badge pending">待補入口</span></div></div></div>
+        <div class="panel observationRecords"><div class="panelTitle"><h3>公開觀課紀錄（最新 5 筆）</h3><span>依授課日期排序 · 截至 2026.12.14</span></div>
+          <div class="docList">
+            <a class="doc" href="https://drive.google.com/file/d/1BwL0TnQBX8mDFHuQuq8aLCw2Ifm5mxr6/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>謝丞隆老師 · 公開觀課完整紀錄</b><small>2026-12-08 · 第 1 節</small></span><span class="docArrow">↗</span></a>
+            <a class="doc" href="https://drive.google.com/file/d/1s1PQZ4_aw2Gj51t_fWJQSttZBGvR07HG/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>邱琬媜老師 · 公開觀課完整紀錄</b><small>2026-11-26 · 第 7 節</small></span><span class="docArrow">↗</span></a>
+            <a class="doc" href="https://drive.google.com/file/d/1VnGSsWVnAZh8K7l5WH6BIseZ1Xa3dGb0/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>廖敏伶老師 · 公開觀課完整紀錄</b><small>2026-11-25 · 第 1 節</small></span><span class="docArrow">↗</span></a>
+            <a class="doc" href="https://drive.google.com/file/d/1xCoMaSK0VLcyyksm0qsmNvW412d3FxnB/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>游蕙伶老師 · 公開觀課完整紀錄</b><small>2026-11-18 · 第 4 節</small></span><span class="docArrow">↗</span></a>
+            <a class="doc" href="https://drive.google.com/file/d/129k-91d2QxVG1mdlYCSlEdB5jbnSR93l/view" target="_blank" rel="noopener"><span class="docIcon">PDF</span><span class="docCopy"><b>陳虹宇老師 · 公開觀課完整紀錄</b><small>2026-11-13 · 第 5 節</small></span><span class="docArrow">↗</span></a>
+          </div>
         </div>
       </section>
 
-      <section id="materials">
+      <section id="materials" class="contentView">
         <div class="sectionHead"><div><div class="sectionNo">06 / Visit references</div><h2>教學資料與法規參考</h2><p>依中央規定與臺中市公開資訊整理；年度表件如有更新，請以主管機關最新公告為準。</p></div></div>
         <div class="sourceGrid">
           <article class="source"><b>國民小學及國民中學正常教學實施要點</b><p>教育部主管法規，含學校自主檢核與課程教學相關依據。</p><a href="https://edu.law.moe.gov.tw/LawContent.aspx?id=GL001120" target="_blank" rel="noopener">教育部法規系統 ↗</a></article>
@@ -158,7 +171,7 @@
         <div class="panel" style="margin-top:13px"><div class="panelTitle"><h3>待補資料</h3><span class="badge pending">預留清單</span></div><div class="tableWrap"><table class="matrix"><thead><tr><th>資料類別</th><th>目前狀態</th><th>後續可放入</th><th>入口</th></tr></thead><tbody><tr><td>正常教學自我檢核表</td><td><span class="badge pending">待確認本學年度最新版</span></td><td>自評結果、佐證資料索引</td><td class="dash">待補</td></tr><tr><td>學習評量辦理情形</td><td><span class="badge pending">待補</span></td><td>評量計畫、命題與檢討資料</td><td class="dash">待補</td></tr><tr><td>編班與分組學習資料</td><td><span class="badge pending">待補</span></td><td>編班公告、分組學習說明</td><td class="dash">待補</td></tr><tr><td>課程執行與教學成果</td><td><span class="badge pending">待補</span></td><td>校本課程教學紀錄、學生作品</td><td class="dash">待補</td></tr></tbody></table></div></div>
       </section>
 
-      <section id="all-docs">
+      <section id="all-docs" class="contentView">
         <div class="sectionHead"><div><div class="sectionNo">07 / Document finder</div><h2>資料索引</h2><p>依關鍵字篩選本站已列出的文件入口。</p></div><label class="searchBar"><span>⌕</span><input id="docSearch" type="search" placeholder="搜尋課表、課程、觀課…" aria-label="搜尋資料入口"></label></div>
         <div class="docList" id="searchDocs">
           <a class="doc" data-search="校本課程總體架構課程計畫" href="https://drive.google.com/file/d/1L95N2_J7c73G-t4AfXz2KRNnTPtdtpRF/view" target="_blank" rel="noopener"><span class="docIcon">計畫</span><span class="docCopy"><b>115 建功學校課程總體架構</b><small>課程計畫</small></span><span class="docArrow">↗</span></a>
@@ -169,9 +182,10 @@
           <a class="doc" data-search="巡堂記錄平台" href="https://beavertechsystem-star.github.io/jk-patrol-system/" target="_blank" rel="noopener"><span class="docIcon">巡堂</span><span class="docCopy"><b>建功國小巡堂記錄平台</b><small>巡堂記錄</small></span><span class="docArrow">↗</span></a>
         </div>
       </section>
+      <div class="homeMore" id="homeMore"><a href="#materials">教學資料與法規參考 ↗</a><a href="#all-docs">資料索引與搜尋 ↗</a></div>
     </main>
     <section id="yearUnavailable" class="yearUnavailable" hidden><div class="yearCard"><span class="yearChip" id="chosenYear">116 學年度</span><h2>學年度資料準備中</h2><p>此年度的課程與教學資料入口已預留，文件備妥後可在這裡查閱。</p></div></section>
-    <footer><span><span class="footerBrand">JK Teaching Normalization Visit</span> · 建功國小 <span id="footerYear">115</span> 學年度</span><span>課程與教學資料｜內容持續更新</span></footer>
+    <footer><span><span class="footerBrand">JK Teaching Normalization Visit</span> · 臺中市北屯區建功國民小學 <span id="footerYear">115</span> 學年度</span><span>課程與教學資料｜內容持續更新</span></footer>
   </div>
   <script>
     const today = new Intl.DateTimeFormat('zh-TW', { dateStyle: 'full', timeZone: 'Asia/Taipei' });
@@ -183,7 +197,31 @@
     const currentMonth = Number(nowParts.find(x=>x.type==='month').value);
     const activeSchoolYear = currentMonth>=8 ? currentYear : currentYear-1;
     for(let y=118;y<=Math.max(118,activeSchoolYear+2);y++){yearSelect.add(new Option(`${y} 學年度`,String(y)))}
-    yearSelect.addEventListener('change',()=>{const is115=yearSelect.value==='115';document.querySelector('main').hidden=!is115;document.getElementById('yearUnavailable').hidden=is115;document.getElementById('chosenYear').textContent=`${yearSelect.value} 學年度`;document.getElementById('footerYear').textContent=yearSelect.value;document.querySelector('.mainNav').hidden=!is115;window.scrollTo({top:0,behavior:'smooth'})});
+    const topicIds=['timetable','curriculum','patrol','observation','materials','all-docs'];
+    const topicTitles={timetable:'課表',curriculum:'課程計畫',patrol:'巡堂紀錄',observation:'公開觀課',materials:'教學資料與法規參考','all-docs':'資料索引'};
+    document.getElementById('quick').classList.add('quickArea');
+    for(const id of topicIds){const section=document.getElementById(id);const bar=document.createElement('div');bar.className='viewBar';bar.innerHTML=`<a href="#top">← 返回首頁</a><span>${topicTitles[id]}</span>`;section.prepend(bar);const foot=document.createElement('div');foot.className='sectionFoot';foot.innerHTML='<a href="#top">回到最頂端 ↑</a>';section.append(foot)}
+    const quickFoot=document.createElement('div');quickFoot.className='sectionFoot';quickFoot.innerHTML='<a href="#top">回到最頂端 ↑</a>';document.getElementById('quick').append(quickFoot);
+    function renderView(){
+      const is115=yearSelect.value==='115';
+      const route=decodeURIComponent(location.hash.slice(1));
+      const topic=is115&&topicIds.includes(route)?route:null;
+      document.querySelector('main').hidden=!is115;
+      document.getElementById('yearUnavailable').hidden=is115;
+      document.getElementById('chosenYear').textContent=`${yearSelect.value} 學年度`;
+      document.getElementById('footerYear').textContent=yearSelect.value;
+      document.querySelector('.mainNav').hidden=!is115;
+      document.querySelector('.hero').hidden=Boolean(topic);
+      document.getElementById('quick').hidden=Boolean(topic);
+      document.getElementById('homeMore').hidden=Boolean(topic);
+      for(const id of topicIds)document.getElementById(id).hidden=id!==topic;
+      document.querySelectorAll('.mainNav a').forEach(a=>{if(a.hash==='#'+topic)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+      requestAnimationFrame(()=>window.scrollTo({top:route==='quick'?document.getElementById('quick').offsetTop-12:0,behavior:'auto'}));
+    }
+    yearSelect.addEventListener('change',()=>{location.hash='#top';renderView()});
+    window.addEventListener('hashchange',renderView);
+    window.addEventListener('load',renderView);
+    renderView();
     const patrolApi='https://script.google.com/macros/s/AKfycbwKD-Jzmea1ZLtaX2Bq_3NQi-ZN-LMXkqI_qAo5ydK5_Hwisdq7ahkDOqFGaeOHFWDc5w/exec';
     async function loadPatrol(){
       try{const response=await fetch(`${patrolApi}?action=list&t=${Date.now()}`,{mode:'cors',cache:'no-store',credentials:'omit'});if(!response.ok)throw new Error('HTTP '+response.status);const data=await response.json();if(!data.ok||!Array.isArray(data.records))throw new Error('資料格式錯誤');renderPatrol(data.records);return}catch(fetchError){}
