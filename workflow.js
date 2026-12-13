@@ -14,7 +14,7 @@
     .reviewList{display:grid;gap:7px;margin:10px 0}.reviewRow{display:flex;align-items:center;justify-content:space-between;gap:8px;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:9px 10px;font-size:12px}
     .reviewRow small{display:block;color:#64748b;margin-top:2px}.reviewMark{font-weight:900;color:#15803d}.reviewPending{font-weight:800;color:#94a3b8}
     .workflowBtns{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:9px}.workflowBtns button{border:0;border-radius:13px;padding:11px;font-weight:900}.confirmBtn{background:#0f766e;color:#fff}.submitBtn{background:#1d4ed8;color:#fff}.approveBtn{background:#15803d;color:#fff}.returnBtn{background:#fff7ed;color:#9a3412;border:1px solid #fdba74!important}
-    .workflowNotice{font-size:12px;color:#475569;line-height:1.55;margin-top:8px}.courseGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.courseTile{border:1px solid #e2e8f0;background:#fff;border-radius:15px;padding:12px;min-height:86px}.courseTile b{display:block;font-size:13px}.courseTile small{display:block;margin-top:7px;color:#94a3b8;font-size:11px;line-height:1.4}
+    .workflowNotice{font-size:12px;color:#475569;line-height:1.55;margin-top:8px}.courseGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.courseTile{border:1px solid #e2e8f0;background:#fff;border-radius:15px;padding:12px;min-height:86px;color:inherit;text-decoration:none;display:block}.courseTile b{display:block;font-size:13px}.courseTile small{display:block;margin-top:7px;color:#64748b;font-size:11px;line-height:1.4}.courseTile.linked{border-color:#99f6e4;background:#f0fdfa}.courseTile.pending small{color:#94a3b8}
     .reportMetaLine{font-size:12px;color:#64748b;margin:4px 0}.reportDetails{max-height:560px;overflow:auto}.reportDetails table{font-size:10px}.reportDetails td,.reportDetails th{padding:6px 4px}
     .centerBack{margin:0 0 10px}.actorSelect{margin-top:8px}
     @media(min-width:700px){.app{max-width:1040px}.evidenceMain{max-width:1000px;margin:auto}.top{padding-left:24px;padding-right:24px}.courseGrid{grid-template-columns:repeat(4,1fr)}.reportDetails table{font-size:12px}.reportPaper{padding:26px}}
@@ -81,10 +81,11 @@
   }
   function courseTiles() {
     return `<div class="courseGrid">
-      <div class="courseTile"><b>校本課程</b><small>課程資料待整理連結</small></div>
-      <div class="courseTile"><b>建功新社區型</b><small>課程資料待整理連結</small></div>
-      <div class="courseTile"><b>閱讀生命</b><small>課程資料待整理連結</small></div>
-      <div class="courseTile"><b>英語課程</b><small>課程資料待整理連結</small></div>
+      <div class="courseTile pending"><b>校本課程</b><small>建置中</small></div>
+      <a class="courseTile linked" href="https://script.google.com/a/macros/mail.jkes.tc.edu.tw/s/AKfycbwDtN0xjhgmkPGXZ5ct5vJdTch4z_YUwwsM4yXErSsUue9m1BGvSTf2z2EB1lk_r5dhYg/exec" target="_blank" rel="noopener noreferrer"><b>建功心，社區情</b><small>開啟課程網站 ↗</small></a>
+      <div class="courseTile pending"><b>閱讀生命</b><small>網站建置中</small></div>
+      <div class="courseTile pending"><b>英語課程</b><small>資料待整理連結</small></div>
+      <a class="courseTile linked" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener noreferrer"><b>每位老師的公開觀課</b><small>開啟公開觀課網站 ↗</small></a>
     </div>`;
   }
 
