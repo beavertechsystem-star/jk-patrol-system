@@ -84,7 +84,7 @@
       <div class="courseTile pending"><b>校本課程</b><small>建置中</small></div>
       <a class="courseTile linked" href="https://script.google.com/a/macros/mail.jkes.tc.edu.tw/s/AKfycbwDtN0xjhgmkPGXZ5ct5vJdTch4z_YUwwsM4yXErSsUue9m1BGvSTf2z2EB1lk_r5dhYg/exec" target="_blank" rel="noopener noreferrer"><b>建功心，社區情</b><small>開啟課程網站 ↗</small></a>
       <div class="courseTile pending"><b>閱讀生命</b><small>網站建置中</small></div>
-      <div class="courseTile pending"><b>英語課程</b><small>資料待整理連結</small></div>
+      <div class="courseTile pending"><b>FUN眼看天下</b><small>資料待整理連結</small></div>
       <a class="courseTile linked" href="https://sites.google.com/mail.jkes.tc.edu.tw/jkes-open-class/jk-open-class" target="_blank" rel="noopener noreferrer"><b>每位老師的公開觀課</b><small>開啟公開觀課網站 ↗</small></a>
     </div>`;
   }
