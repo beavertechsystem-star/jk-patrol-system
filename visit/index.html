@@ -65,6 +65,7 @@
     @media(max-width:900px){.showcaseGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:600px){.showcaseGrid{grid-template-columns:1fr}.showcasePhoto{height:210px}}
     .timetableFinder{padding:22px;border:1px solid #ead7bf;border-radius:22px;background:#fff9f0;margin-bottom:22px}.timetableFinder h3{font-size:22px;margin:0 0 4px}.timetableFinder p{font-size:14px;color:#766b5f;margin:0 0 16px}.scheduleTabs,.scheduleFilters{display:flex;gap:9px;flex-wrap:wrap}.scheduleTabs{margin-bottom:14px}.scheduleTabs button,.scheduleFilters button{border:1px solid #e7c9a8;border-radius:999px;background:#fffdfa;color:#765a43;padding:9px 15px;cursor:pointer;font-weight:800}.scheduleTabs button[aria-pressed="true"],.scheduleFilters button[aria-pressed="true"]{background:#c56b30;border-color:#c56b30;color:#fff}.scheduleTabs button:focus-visible,.scheduleFilters button:focus-visible,.scheduleIndexCard:focus-visible{outline:3px solid #f2b76c;outline-offset:3px}.scheduleSearch{display:block;margin:16px 0 11px}.scheduleSearch span{display:block;font-size:13px;font-weight:800;margin-bottom:5px}.scheduleSearch input{width:100%;max-width:440px;border:1px solid #dec9af;border-radius:12px;background:#fff;padding:12px 14px;font:inherit;font-size:16px;color:#393b3a}.scheduleResultCount{color:#765e48;font-size:13px;font-weight:800;margin:12px 0}.scheduleResults{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.scheduleIndexCard{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border:1px solid #eadbc7;border-radius:15px;background:#fffdfa;min-height:113px}.scheduleIndexCard:hover{border-color:#d4905a;background:#fff6e9}.scheduleIndexCard b{font-size:17px}.scheduleIndexCard small{font-size:12px;color:#716d66}.scheduleIndexCard span{margin-top:auto;font-size:12px;color:#a4592d;font-weight:850}.scheduleSourceHeading{font-size:18px;margin:0 0 11px}.footerIdentity{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}.assistantSignature{text-align:left;color:#aeaaa3;font-size:12px;letter-spacing:.08em}
+    .timetableFinder{margin-top:22px}
     @media(max-width:850px){.scheduleResults{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:600px){.timetableFinder{padding:16px}.timetableFinder h3{font-size:20px}.scheduleResults{grid-template-columns:1fr}.scheduleTabs button,.scheduleFilters button{padding:8px 12px}.footerIdentity{gap:6px 14px}.assistantSignature{font-size:11px}}
   </style>
@@ -101,14 +102,6 @@
 
       <section id="timetable" class="contentView">
         <div class="sectionHead"><div><div class="sectionNo">02 / Timetable</div><h2>115 學年度課表</h2><p>快速開啟各類總課表，供課程與授課安排檢閱。</p></div><span class="badge ready">已找到 5 份總課表</span></div>
-        <div class="timetableFinder" aria-labelledby="timetableFinderTitle">
-          <h3 id="timetableFinderTitle">查找班級與教師課表</h3><p>依年段挑選班級，或輸入班級代號、老師姓名。點選結果即可直接閱讀對應的單頁課表。</p>
-          <div class="scheduleTabs" role="group" aria-label="課表查找類型"><button type="button" data-schedule-mode="class" aria-pressed="true">班級課表</button><button type="button" data-schedule-mode="teacher" aria-pressed="false">教師課表</button></div>
-          <div class="scheduleFilters" id="scheduleGradeFilters" role="group" aria-label="選擇年段"><button type="button" data-schedule-grade="low" aria-pressed="true">低年級 1–2</button><button type="button" data-schedule-grade="middle" aria-pressed="false">中年級 3–4</button><button type="button" data-schedule-grade="high" aria-pressed="false">高年級 5–6</button><button type="button" data-schedule-grade="all" aria-pressed="false">全部班級</button></div>
-          <div class="scheduleFilters" id="scheduleTeacherFilters" role="group" aria-label="教師課表類別" hidden><button type="button" data-schedule-type="all" aria-pressed="true">全部教師</button><button type="button" data-schedule-type="subject" aria-pressed="false">科任</button><button type="button" data-schedule-type="admin" aria-pressed="false">行政</button><button type="button" data-schedule-type="resource" aria-pressed="false">資源班</button></div>
-          <label class="scheduleSearch"><span>搜尋課表</span><input id="scheduleSearch" type="search" placeholder="輸入班級代號或導師姓名，例如 305、謝丞隆" autocomplete="off"></label>
-          <div id="scheduleResultCount" class="scheduleResultCount" role="status" aria-live="polite"></div><div id="scheduleResults" class="scheduleResults"></div>
-        </div>
         <h3 class="scheduleSourceHeading">完整總課表</h3>
         <div class="scheduleGrid">
           <article class="scheduleCard"><b>級任導師總課表</b><small>全校班級課程安排</small><a href="https://drive.google.com/file/d/17xaGu6FVCQPdzmR_A1EkPVKkBax-WlHo/view" target="_blank" rel="noopener">開啟 PDF ↗</a></article>
@@ -117,6 +110,15 @@
           <article class="scheduleCard"><b>行政教師總課表</b><small>行政兼課安排</small><a href="https://drive.google.com/file/d/1Sp2I0R6KAePCchW96i6bcweBys-kOPMG/view" target="_blank" rel="noopener">開啟 PDF ↗</a></article>
           <article class="scheduleCard"><b>科任教室總課表</b><small>專科教室使用安排</small><a href="https://drive.google.com/file/d/1ILf8ghK2cTxMYx9Qi0Fg1In6929IhRnt/view" target="_blank" rel="noopener">開啟 PDF ↗</a></article>
           <article class="scheduleCard"><b>本土語與外師課表</b><small>另有專項課表可供檢閱</small><a href="https://drive.google.com/drive/folders/1bvtiWQSpWXkhTUr0jMbR0RgxMIH_ag1i" target="_blank" rel="noopener">開啟課表資料夾 ↗</a></article>
+        </div>
+
+        <div class="timetableFinder" aria-labelledby="timetableFinderTitle">
+          <h3 id="timetableFinderTitle">查找班級與教師課表</h3><p>依年段挑選班級，或輸入班級代號、老師姓名。點選結果即可直接閱讀對應的單頁課表。</p>
+          <div class="scheduleTabs" role="group" aria-label="課表查找類型"><button type="button" data-schedule-mode="class" aria-pressed="true">班級課表</button><button type="button" data-schedule-mode="teacher" aria-pressed="false">教師課表</button></div>
+          <div class="scheduleFilters" id="scheduleGradeFilters" role="group" aria-label="選擇年段"><button type="button" data-schedule-grade="low" aria-pressed="true">低年級 1–2</button><button type="button" data-schedule-grade="middle" aria-pressed="false">中年級 3–4</button><button type="button" data-schedule-grade="high" aria-pressed="false">高年級 5–6</button><button type="button" data-schedule-grade="all" aria-pressed="false">全部班級</button></div>
+          <div class="scheduleFilters" id="scheduleTeacherFilters" role="group" aria-label="教師課表類別" hidden><button type="button" data-schedule-type="all" aria-pressed="true">全部教師</button><button type="button" data-schedule-type="subject" aria-pressed="false">科任</button><button type="button" data-schedule-type="admin" aria-pressed="false">行政</button><button type="button" data-schedule-type="resource" aria-pressed="false">資源班</button></div>
+          <label class="scheduleSearch"><span>搜尋課表</span><input id="scheduleSearch" type="search" placeholder="輸入班級代號或導師姓名，例如 305、謝丞隆" autocomplete="off"></label>
+          <div id="scheduleResultCount" class="scheduleResultCount" role="status" aria-live="polite"></div><div id="scheduleResults" class="scheduleResults"></div>
         </div>
       </section>
 
@@ -218,7 +220,7 @@
       <div class="homeMore" id="homeMore"><a href="#materials">教學資料與法規參考 ↗</a><a href="#all-docs">資料索引與搜尋 ↗</a></div>
     </main>
     <section id="yearUnavailable" class="yearUnavailable" hidden><div class="yearCard"><span class="yearChip" id="chosenYear">116 學年度</span><h2>學年度資料準備中</h2><p>此年度的課程與教學資料入口已預留，文件備妥後可在這裡查閱。</p></div></section>
-    <footer><div class="footerIdentity"><span class="footerBrand">JK Teaching Normalization Visit</span><span class="assistantSignature">阿詹的行政小助手 V1.1.0</span></div><span>課程與教學資料｜內容持續更新</span></footer>
+    <footer><div class="footerIdentity"><span class="footerBrand">JK Teaching Normalization Visit</span><span class="assistantSignature">阿詹的行政小助手 V1.1.1</span></div><span>課程與教學資料｜內容持續更新</span></footer>
   </div>
   <script>
     const today = new Intl.DateTimeFormat('zh-TW', { dateStyle: 'full', timeZone: 'Asia/Taipei' });
