@@ -68,6 +68,12 @@
     .timetableFinder{margin-top:22px}
     @media(max-width:850px){.scheduleResults{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:600px){.timetableFinder{padding:16px}.timetableFinder h3{font-size:20px}.scheduleResults{grid-template-columns:1fr}.scheduleTabs button,.scheduleFilters button{padding:8px 12px}.footerIdentity{gap:6px 14px}.assistantSignature{font-size:11px}}
+    .cornerTools{position:fixed;right:18px;bottom:18px;z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:8px;max-width:min(320px,calc(100vw - 36px))}
+    .cornerTools .accessNote{position:static;right:auto;bottom:auto;z-index:auto;max-width:100%}
+    .pageViewCounter{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #ead8be;border-radius:999px;background:#fffaf1;box-shadow:0 6px 18px #6f4e2a20;color:#725d49;font-size:11px;font-weight:800;white-space:nowrap}
+    .pageViewCounter strong{font-size:13px;color:#a85b31;font-variant-numeric:tabular-nums}
+    @media(max-width:600px){.cornerTools{right:10px;bottom:10px;max-width:calc(100vw - 20px)}}
+    @media print{.cornerTools{display:none}}
   </style>
 </head>
 <body>
@@ -87,8 +93,6 @@
         </div>
         <div class="bikoPose bikoWave" role="img" aria-label="Biko 揮手" title="Biko 歡迎您"></div>
       </section>
-
-      <details class="accessNote"><summary aria-label="文件存取說明">ⓘ 文件存取</summary><p>部分文件需以學校帳號登入；如無法開啟，請洽管理者確認閱讀權限。</p></details>
 
       <section id="quick">
         <div class="sectionHead"><div><div class="sectionNo">01 / Quick access</div><h2>選擇資料主題</h2><p>點選主題卡片，進入該項資料頁。</p></div></div>
@@ -219,12 +223,24 @@
       </section>
       <div class="homeMore" id="homeMore"><a href="#materials">教學資料與法規參考 ↗</a><a href="#all-docs">資料索引與搜尋 ↗</a></div>
     </main>
+    <aside class="cornerTools" aria-label="網站資訊">
+      <div class="pageViewCounter" id="pageViewCounter" title="自 2026 年 12 月 22 日起累計正式網站的頁面載入次數"><span>網頁瀏覽次數</span><strong id="pageViewCount" aria-live="polite">—</strong></div>
+      <details class="accessNote"><summary aria-label="文件存取說明">ⓘ 文件存取</summary><p>部分文件需以學校帳號登入；如無法開啟，請洽管理者確認閱讀權限。</p></details>
+    </aside>
     <section id="yearUnavailable" class="yearUnavailable" hidden><div class="yearCard"><span class="yearChip" id="chosenYear">116 學年度</span><h2>學年度資料準備中</h2><p>此年度的課程與教學資料入口已預留，文件備妥後可在這裡查閱。</p></div></section>
-    <footer><div class="footerIdentity"><span class="footerBrand">JK Teaching Normalization Visit</span><span class="assistantSignature">阿詹的行政小助手 V1.1.1</span></div><span>課程與教學資料｜內容持續更新</span></footer>
+    <footer><div class="footerIdentity"><span class="footerBrand">JK Teaching Normalization Visit</span><span class="assistantSignature">阿詹的行政小助手 V1.2.0</span></div><span>課程與教學資料｜內容持續更新</span></footer>
   </div>
   <script>
     const today = new Intl.DateTimeFormat('zh-TW', { dateStyle: 'full', timeZone: 'Asia/Taipei' });
     document.getElementById('today').textContent = today.format(new Date());
+    const pageViewCounter=document.getElementById('pageViewCounter');
+    const pageViewCount=document.getElementById('pageViewCount');
+    if(location.hostname==='beavertechsystem-star.github.io'&&/^\/jk-patrol-system\/visit\/(?:index\.html)?$/.test(location.pathname)){
+      fetch('https://countapi.mileshilliard.com/api/v1/hit/jk-teaching-normalization-visit-pageviews-20261222',{mode:'cors',cache:'no-store',credentials:'omit'})
+        .then(response=>{if(!response.ok)throw new Error('Counter unavailable');return response.json()})
+        .then(data=>{if(!Number.isSafeInteger(data.value)||data.value<0)throw new Error('Invalid counter');pageViewCount.textContent=new Intl.NumberFormat('zh-TW').format(data.value)})
+        .catch(()=>{pageViewCounter.title='目前無法讀取瀏覽次數';pageViewCount.textContent='—'});
+    }else pageViewCounter.hidden=true;
 
     const yearSelect = document.getElementById('schoolYear');
     const nowParts = new Intl.DateTimeFormat('en-US',{year:'numeric',month:'numeric',timeZone:'Asia/Taipei'}).formatToParts(new Date());
